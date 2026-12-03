@@ -1,0 +1,4 @@
+Bootstrap: docker-daemon 
+From: sun_ilqr:latest 
+
+%post

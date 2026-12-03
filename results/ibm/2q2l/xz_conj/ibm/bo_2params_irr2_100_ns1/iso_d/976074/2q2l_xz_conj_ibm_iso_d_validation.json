@@ -1,0 +1,76 @@
+{
+  "environment": {
+    "time_utc": "2026-11-16T12:16:13.414005+00:00",
+    "cpu_model": "AMD EPYC 9654 96-Core Processor",
+    "cpus_available": 48,
+    "cpus_node": 192,
+    "mem_total": "1584901872 kB",
+    "xla_flags": null,
+    "python": "3.14.4",
+    "platform": "Linux-5.15.0-141-generic-x86_64-with-glibc2.43",
+    "jax": "0.12.0.1",
+    "jaxlib": "0.12.0.1",
+    "jax_enable_x64": true,
+    "jax_devices": [
+      "cpu:0"
+    ]
+  },
+  "timing": {
+    "n_seeds": 1,
+    "total_time": 3.005436696112156,
+    "sum_main_time": 2.9614683389663696,
+    "sum_setup_time": 1.2961059734225273,
+    "sum_compile_time": 0.9282240867614746,
+    "sum_exec_time": 0.7205671817064285,
+    "sum_data_time": 0.016438230872154236,
+    "sum_store_time": 0.04395188391208649,
+    "sum_n_iter": 30,
+    "exec_time_per_iter": 0.02401890605688095,
+    "peak_rss_gb": 0.9779243469238281,
+    "unaccounted_time": 0.0001493394374847412
+  },
+  "config": {
+    "SOLVER": {
+      "N": 481,
+      "max_iter": 30,
+      "time_direction": "forward",
+      "max_iter_inverse": 10,
+      "max_iter_linesearch": 10,
+      "break_infid": 1e-16,
+      "rho_schedule": "nielsen",
+      "state_regu": false,
+      "rho_init": "lm",
+      "riccati_frame": true,
+      "ddp": false,
+      "verbose": 0,
+      "debug": "None"
+    },
+    "MODEL": {
+      "dt": 0.5,
+      "rabi0": 0.0921,
+      "alpha0": -0.312,
+      "name": "quantum_iso_d",
+      "model_type": "ibm"
+    },
+    "INIT": {
+      "u_type": "const",
+      "u_0": 0.0,
+      "x_0": "identity"
+    },
+    "COST": {
+      "name": "quadratic_phase_inv_d",
+      "Qu_r": 36199.04110424927,
+      "Qx_r": 0.0,
+      "Qx_f": 20000000.0,
+      "Gu_r": 0.0,
+      "Qw_r": 1.139136947180428,
+      "Qw_f": 80000000.0,
+      "Gw_f": 0.0,
+      "Gx_f": "xz_conj"
+    },
+    "SAVE": {
+      "path": "./results/ibm/",
+      "run_name": "iso_d"
+    }
+  }
+}

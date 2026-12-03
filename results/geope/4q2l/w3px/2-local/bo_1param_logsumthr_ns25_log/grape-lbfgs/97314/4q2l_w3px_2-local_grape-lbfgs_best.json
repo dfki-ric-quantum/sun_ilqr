@@ -1,0 +1,19 @@
+{
+  "exponents": {
+    "memory": 0.6046651452636795
+  },
+  "values": {
+    "memory": 40.24066464714608
+  },
+  "target": -392.1609014803988,
+  "n_evaluations": 10,
+  "n_repeats": 40,
+  "bo_max": {
+    "params": {
+      "memory": 2.0
+    },
+    "target": -392.00523408098445
+  },
+  "select_tolerance": 1.0,
+  "bo_state_from": 97117
+}

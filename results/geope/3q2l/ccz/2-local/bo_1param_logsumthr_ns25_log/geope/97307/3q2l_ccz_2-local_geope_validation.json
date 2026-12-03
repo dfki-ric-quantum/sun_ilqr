@@ -1,0 +1,33 @@
+{
+  "environment": {
+    "time_utc": "2026-11-10T17:27:41.642227+00:00",
+    "cpu_model": "AMD EPYC 9654 96-Core Processor",
+    "cpus_available": 48,
+    "cpus_node": 192,
+    "mem_total": "1584901912 kB",
+    "xla_flags": null,
+    "python": "3.14.4",
+    "platform": "Linux-5.15.0-141-generic-x86_64-with-glibc2.43",
+    "jax": "0.12.0.1",
+    "jaxlib": "0.12.0.1",
+    "jax_enable_x64": true,
+    "jax_devices": [
+      "cpu:0"
+    ]
+  },
+  "timing": {
+    "n_seeds": 25,
+    "total_time": 4.325600512325764,
+    "sum_main_time": 4.259829752147198,
+    "sum_setup_time": 0.9785852655768394,
+    "sum_compile_time": 0.6140921115875244,
+    "sum_exec_time": 2.399482801556587,
+    "sum_data_time": 0.00752171128988266,
+    "sum_check_time": 0.2599068656563759,
+    "sum_store_time": 0.06334807723760605,
+    "sum_n_iter": 842,
+    "exec_time_per_iter": 0.002849742044604023,
+    "peak_rss_gb": 0.5190086364746094,
+    "unaccounted_time": 0.0026636794209480286
+  }
+}

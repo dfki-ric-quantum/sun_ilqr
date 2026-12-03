@@ -1,0 +1,19 @@
+{
+  "exponents": {
+    "max_step_size": -0.2046704610738802
+  },
+  "values": {
+    "max_step_size": 6.242082997308053
+  },
+  "target": -820.6566469146155,
+  "n_evaluations": 50,
+  "n_repeats": 0,
+  "bo_max": {
+    "params": {
+      "max_step_size": -0.2046704610738802
+    },
+    "target": -820.6566469146155
+  },
+  "select_tolerance": null,
+  "bo_state_from": 97092
+}

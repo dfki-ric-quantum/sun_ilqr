@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+.vscode/
+**/__pycache__/
+*.swp
+*.swo
+# plots and tables are produced from the run data (*.pkl, *.json) by the plotting scripts
+/results/**/*.pdf
+/results/**/*.tex
+/results/**/*.csv
+/results/**/aggregated/logs/
+*/*.sif
+/tmp/

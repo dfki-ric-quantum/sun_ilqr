@@ -1,0 +1,52 @@
+{
+  "method": "geope",
+  "tuned": "max_step_size",
+  "problem": {
+    "gate": "ccz",
+    "model": "2-local",
+    "piecewise_steps": 12,
+    "delta_t": 1.0,
+    "infidelity_target": 5e-15,
+    "max_iterations": 50,
+    "init_spread": 2.0,
+    "n_runs": 1,
+    "first_seed": 0,
+    "sparse_projection": true,
+    "basis_convention": "1j",
+    "run_id": 97304,
+    "max_step_size": 10.0,
+    "gram_schmidt_factor": 1.2,
+    "line_search": "armijo"
+  },
+  "bo": {
+    "name": "bo_1param_logsumthr_ns25_log",
+    "n_seeds": 25,
+    "kappa": 5.0,
+    "alpha": 0.02,
+    "threshold": null,
+    "cost_type": "log-sum-thr",
+    "range": null,
+    "params": [
+      [
+        "max_step_size",
+        -1.0,
+        1.0
+      ]
+    ],
+    "kernel": null,
+    "length_scale_min": null,
+    "probe_values": 3,
+    "rnd_init_points": 5,
+    "evals": 50,
+    "bo_seed": 1,
+    "verbose": 2,
+    "n_seeds_val": 25,
+    "seeds_val_type": "same",
+    "aggregate": "mean",
+    "aggregation": "mean"
+  },
+  "selection": {
+    "select_tolerance": null,
+    "bo_state_from": 97087
+  }
+}
